@@ -21,21 +21,18 @@
 ## Как обновить сайт
 
 1. Отредактировать файлы в этой папке.
-2. Закоммитить и отправить в GitHub:
+2. Запустить из `D:\AVo_Flutter`:
 
    ```powershell
-   cd D:\AVo_Flutter\site
-   git add -A
-   git commit -m "Обновление сайта"
-   git push
+   .\обновить_сайт.ps1 "Что изменилось"
    ```
 
+   Скрипт сам закоммитит изменения и отправит их в GitHub, используя токен из
+   `D:\AVo_Flutter\github_token.txt` (в репозиторий токен не попадает; срок
+   действия — до 14.01.2027, при необходимости его можно отозвать в GitHub:
+   Settings → Developer settings → Personal access tokens).
 3. Через 1–2 минуты изменения появятся на https://avofinder.github.io/avofinder-site/
    (статус сборки — вкладка **Actions** в репозитории).
-
-Для `git push` нужен доступ к GitHub: либо сохранённый токен (см.
-`D:\AVo_Flutter\github_token.txt`, срок действия до 14.01.2027), либо вход
-через браузер.
 
 ## После публикации приложения в RuStore
 

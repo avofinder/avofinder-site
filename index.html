@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>АвоФиндер — помощник по обслуживанию автомобиля</title>
+  <meta name="description" content="АвоФиндер — бесплатный офлайн-помощник для автомобиля: учёт ТО, запчасти по модели, напоминания, расчёт топлива и сервисы рядом. Данные хранятся только на телефоне.">
+  <meta name="theme-color" content="#0f1115">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="АвоФиндер — помощник по обслуживанию автомобиля">
+  <meta property="og:description" content="Учёт ТО, запчасти по модели, напоминания, топливо и сервисы рядом. Работает офлайн.">
+  <meta property="og:image" content="icon.png">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="index.html" aria-label="АвоФиндер — на главную">
+        <span class="logo-icon"><img src="icon.png" alt=""></span>
+        АвоФиндер
+      </a>
+      <nav class="nav" aria-label="Навигация по сайту">
+        <a href="#features">Возможности</a>
+        <a href="#about">О приложении</a>
+        <a href="privacy.html">Политика конфиденциальности</a>
+        <a href="mailto:avofinder@mail.ru">Поддержка</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge"><span class="badge-dot"></span> Бесплатное приложение для Android</div>
+          <h1>Все заботы о машине — <span>в одном месте</span></h1>
+          <p class="lead">«АвоФиндер» помогает помнить о замене масла и других работах, подбирает расходники по модели, считает топливо и подсказывает сервисы рядом. Работает без интернета.</p>
+          <div class="actions">
+            <!-- После публикации в RuStore проверьте ссылку на карточку приложения -->
+            <a class="btn btn-primary" href="https://www.rustore.ru/catalog/app/org.pawel.avofinder" rel="noopener">Скачать в RuStore</a>
+            <a class="btn" href="privacy.html">Политика конфиденциальности</a>
+          </div>
+          <p class="btn-note">Скоро в RuStore · Android 8.0 и новее · без рекламы и трекеров</p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="phone">
+            <div class="phone-screen">
+              <div class="phone-top"><span>АвоФиндер</span><span>офлайн</span></div>
+              <div class="phone-title">Гараж</div>
+              <div class="car-card">
+                <div class="car-img"><img src="icon.png" alt=""></div>
+                <div class="car-name">Lada Granta</div>
+                <div class="car-sub">1.6 8V · пробег 70 000 км</div>
+              </div>
+              <div class="mini-grid">
+                <div class="mini-tile"><small>ТО авто</small>4 работы</div>
+                <div class="mini-tile"><small>Запчасти</small>по модели</div>
+                <div class="mini-tile"><small>Топливо</small>24 л · 1 500 ₽</div>
+                <div class="mini-tile"><small>Напоминания</small>2 активных</div>
+              </div>
+              <div class="next-job">
+                <b>Ближайшая работа: замена масла</b>
+                Осталось 4 000 км
+                <div class="bar"><i></i></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Возможности</div>
+          <h2>Всё, что нужно для спокойной эксплуатации авто</h2>
+          <p>Без лишнего: только понятные инструменты, которые помогают вовремя обслуживать машину и не переплачивать.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-icon">🚗</div>
+            <h3>Гараж</h3>
+            <p>Модель, двигатель, пробег и фото автомобиля. Если фото нет — показывается анимированная машина.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">🔧</div>
+            <h3>ТО авто</h3>
+            <p>Регламент работ, остаток в километрах и днях, история замен. Работы без истории не пугают ложным перепробегом.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">🧩</div>
+            <h3>Запчасти по модели</h3>
+            <p>Расходники, объёмы жидкостей и артикулы-ориентиры для 148 моделей и 154 регламентов. Поиск понимает разговорные названия.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">🔔</div>
+            <h3>Напоминания</h3>
+            <p>Уведомления о ТО придут даже при закрытом приложении. Звук можно выбрать свой — из мелодий или музыки телефона.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">⛽</div>
+            <h3>Расчёт топлива</h3>
+            <p>Посчитайте расход и стоимость поездки, а по заправке и пробегу узнайте реальный средний расход.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">📍</div>
+            <h3>Сервисы рядом</h3>
+            <p>Подскажет, как уточнить запрос, и откроет поиск автосервиса в 2ГИС, Яндекс Картах или браузере.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="privacy-band">
+          <div>
+            <div class="eyebrow">Приватность</div>
+            <h2>Ваши данные остаются у вас</h2>
+            <p>«АвоФиндер» работает офлайн: сведения об автомобиле, ТО, напоминаниях и фото хранятся только на вашем устройстве. Приложение не собирает, не передаёт и не продаёт личные данные. Резервную копию можно сохранить в файл и перенести на другой телефон.</p>
+          </div>
+          <a class="btn" href="privacy.html">Читать политику</a>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>Офлайн</b><span>не требует интернета для работы</span></div>
+          <div class="fact"><b>Без рекламы</b><span>и без аналитических SDK</span></div>
+          <div class="fact"><b>Бесплатно</b><span>скачивание и основные функции</span></div>
+          <div class="fact"><b>Локально</b><span>данные не уходят с устройства</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <div class="section-head" style="margin-bottom:14px">
+          <div class="eyebrow">Связь</div>
+          <h2>Вопросы и предложения</h2>
+          <p>Нашли ошибку или есть идея, как сделать «АвоФиндер» удобнее? Напишите на почту поддержки — <a href="mailto:avofinder@mail.ru">avofinder@mail.ru</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>© 2026 АвоФиндер</span>
+        <div class="footer-links">
+          <a href="privacy.html">Политика конфиденциальности</a>
+          <a href="mailto:avofinder@mail.ru">avofinder@mail.ru</a>
+        </div>
+      </div>
+      <p class="disclaimer">Приложение «АвоФиндер» — справочный помощник. Интервалы ТО, объёмы жидкостей и артикулы запчастей носят ориентировочный характер и могут не совпадать с официальным руководством производителя. Приложение не является официальным сервисом производителей автомобилей, магазинов запчастей или картографических сервисов.</p>
+    </div>
+  </footer>
+</body>
+</html>

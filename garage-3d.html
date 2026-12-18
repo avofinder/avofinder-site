@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>АвоФиндер Гараж 3D — интерактивный 3D-справочник по обслуживанию авто</title>
+  <meta name="description" content="«АвоФиндер Гараж 3D» — бесплатный офлайн-справочник по обслуживанию автомобиля: интерактивная 3D-машина в гараже, 148 моделей и 90 тем, помощник по симптомам и озвучка. Работает без интернета, реклама только добровольная — за жетоны в магазине.">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://avofinder.github.io/avofinder-site/garage-3d.html">
+  <meta property="og:title" content="АвоФиндер Гараж 3D — интерактивный 3D-справочник по обслуживанию авто">
+  <meta property="og:description" content="3D-гараж, 148 моделей и 90 тем, офлайн-помощник и добровольная реклама за жетоны. Бесплатно для Android.">
+  <meta property="og:image" content="https://avofinder.github.io/avofinder-site/shots/01_garage_3d.png">
+  <link rel="canonical" href="https://avofinder.github.io/avofinder-site/garage-3d.html">
+  <link rel="icon" type="image/png" href="icon-3d.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="garage3d">
+  <header class="site-header">
+    <div class="container">
+      <a class="logo" href="garage-3d.html" aria-label="АвоФиндер Гараж 3D — на главную">
+        <span class="logo-icon"><img src="icon-3d.png" alt=""></span>
+        АвоФиндер Гараж 3D
+      </a>
+      <nav class="nav" aria-label="Навигация по сайту">
+        <a href="#features">Возможности</a>
+        <a href="#shots">Скриншоты</a>
+        <a href="#about">О приложении</a>
+        <a href="privacy-3d.html">Политика конфиденциальности</a>
+        <a href="mailto:avofinder@mail.ru">Поддержка</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="badge"><span class="badge-dot"></span> Бесплатное приложение для Android</div>
+          <h1>Ваш гараж — <span>в формате 3D</span></h1>
+          <p class="lead">«АвоФиндер Гараж 3D» — офлайн-справочник по обслуживанию автомобиля с интерактивной 3D-машиной. Вращайте машину, открывайте капот и двери, переходите к нужному узлу нажатием, спрашивайте помощника — и получайте инструкции из встроенной базы для 148 моделей.</p>
+          <div class="actions">
+            <!-- После публикации в RuStore замените span на ссылку:
+                 <a class="btn btn-primary" href="https://www.rustore.ru/catalog/app/org.pawel.avofinder3d" rel="noopener">Скачать в RuStore</a> -->
+            <span class="btn btn-primary" aria-disabled="true">Скоро в RuStore</span>
+            <a class="btn" href="privacy-3d.html">Политика конфиденциальности</a>
+          </div>
+          <p class="btn-note">Android 7.0 и новее · офлайн-справочник · реклама только добровольная</p>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <div class="phone phone-photo">
+            <div class="phone-shot">
+              <img src="shots/hero_start.png" alt="" width="1080" height="2436">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Возможности</div>
+          <h2>Справочник, который можно потрогать</h2>
+          <p>Все темы и инструкции открыты без рекламы и без интернета: 3D-машина, каталог по узлам, помощник и косметика в гараже.</p>
+        </div>
+        <div class="features">
+          <article class="feature">
+            <div class="feature-icon">🚗</div>
+            <h3>Интерактивный 3D-гараж</h3>
+            <p>Настоящая 3D-машина в гараже с кран-балкой и подъёмником. Вращение пальцем, масштаб щипком, двойное быстрое касание возвращает камеру к исходному ракурсу. Нажатие на капот, дверь, фару, колесо или аккумулятор открывает нужный раздел.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">📚</div>
+            <h3>90 тем в 5 разделах</h3>
+            <p>Двигатель, колёса и подвеска, электрика, жидкости, салон и двери. У каждой темы — понятный план работ, предупреждения и данные из базы для выбранной модели и двигателя.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">🧩</div>
+            <h3>148 моделей и 284 варианта</h3>
+            <p>От Lada и ВАЗ до иномарок и электромобилей. В карточке — объём и вязкость масла, фильтры, свечи, колодки, регламент ТО и ГРМ. Поиск понимает разговорные слова («омывайка», «абс», «радиатор»).</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">💬</div>
+            <h3>Офлайн-помощник «ИИ»</h3>
+            <p>Опишите симптом своими словами — помощник подскажет, что проверить, и даст кнопку перехода в тему. Учитывает вашу модель, тип двигателя (бензин, дизель, электромобиль) и оснащение. Режим «Сброс» начинает разговор заново.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">🔊</div>
+            <h3>Пять голосов</h3>
+            <p>Ответы помощника можно читать вслух системным синтезом речи. Спокойный, бодрый, низкий, мужской и мужской низкий — любой голос можно прослушать до покупки озвучки и выключить в один клик.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon">🎨</div>
+            <h3>Магазин за жетоны</h3>
+            <p>Растения в гараже, цвет кузова, плитка пола, форма сотрудника и озвучка. Жетоны — за добровольный просмотр ролика в магазине: 1 жетон за полный просмотр, до 10 в день. На темы, помощника и 3D-гараж реклама не влияет.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="shots">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Скриншоты</div>
+          <h2>Как это выглядит на телефоне</h2>
+          <p>Реальные экраны приложения: 3D-гараж, помощник, озвучка, косметика, расстановка декора и темы справочника.</p>
+        </div>
+        <div class="shots">
+          <figure class="shot">
+            <img src="shots/01_garage_3d.png" alt="3D-гараж: машина, кран-балка, подъёмник и кнопки «Магазин», «ИИ» и «?»" loading="lazy" width="1080" height="1920">
+            <figcaption><b>3D-гараж</b>Вращайте машину, открывайте капот и двери, нажимайте на узлы.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="shots/02_assistant.png" alt="Офлайн-помощник: вопрос «какое масло залить» и ответ с подсказками" loading="lazy" width="1080" height="1920">
+            <figcaption><b>Помощник по симптомам</b>Опишите проблему словами — получите план проверки и тему.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="shots/03_voice.png" alt="Магазин, вкладка «Помощник»: пять голосов озвучки с кнопками «Прослушать»" loading="lazy" width="1080" height="1920">
+            <figcaption><b>Пять голосов</b>Любой голос можно прослушать до покупки в магазине.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="shots/04_custom.png" alt="Настройка гаража: цвет машины, плитка пола и одежда сотрудника" loading="lazy" width="1080" height="1920">
+            <figcaption><b>Косметика</b>Цвет кузова, плитка пола, форма сотрудника и растения.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="shots/05_placement.png" alt="Режим расстановки: растение и кран-балка перетаскиваются по полу гаража" loading="lazy" width="1080" height="1920">
+            <figcaption><b>Расстановка декора</b>Растения, кран-балку и подъёмник можно двигать по полу гаража.</figcaption>
+          </figure>
+          <figure class="shot">
+            <img src="shots/06_topics.png" alt="Список тем справочника по выбранному автомобилю с поиском" loading="lazy" width="1080" height="1920">
+            <figcaption><b>Темы и поиск</b>90 инструкций по узлам с данными для вашей модели.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="privacy-band">
+          <div>
+            <div class="eyebrow">Приватность и честная реклама</div>
+            <h2>Данные остаются на устройстве</h2>
+            <p>«АвоФиндер Гараж 3D» работает без регистрации и аккаунтов: выбранная машина, прогресс магазина и настройки хранятся только на вашем телефоне, сохранение магазина защищено HMAC-подписью и резервной копией. Интернет нужен только для добровольного рекламного ролика VK Ads в магазине — за полный просмотр начисляется жетон. Справочник, 3D-машина и помощник работают офлайн.</p>
+          </div>
+          <a class="btn" href="privacy-3d.html">Читать политику</a>
+        </div>
+        <div class="facts">
+          <div class="fact"><b>Офлайн</b><span>справочник, помощник и 3D-гараж без интернета</span></div>
+          <div class="fact"><b>Без обязательной рекламы</b><span>ролик смотрят только по кнопке в магазине</span></div>
+          <div class="fact"><b>Бесплатно</b><span>все 90 тем, помощник и 3D-машина открыты сразу</span></div>
+          <div class="fact"><b>90 тем</b><span>в 5 разделах · 148 моделей · Android 7.0+</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="support">
+      <div class="container">
+        <div class="section-head" style="margin-bottom:14px">
+          <div class="eyebrow">Связь</div>
+          <h2>Вопросы и предложения</h2>
+          <p>Нашли ошибку или есть идея, как сделать «АвоФиндер Гараж 3D» удобнее? Напишите на почту поддержки — <a href="mailto:avofinder@mail.ru">avofinder@mail.ru</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-row">
+        <span>© 2026 АвоФиндер Гараж 3D</span>
+        <div class="footer-links">
+          <a href="privacy-3d.html">Политика конфиденциальности</a>
+          <a href="index.html">Сайт «АвоФиндер»</a>
+          <a href="mailto:avofinder@mail.ru">avofinder@mail.ru</a>
+        </div>
+      </div>
+      <p class="disclaimer">Приложение «АвоФиндер Гараж 3D» — справочный помощник по обслуживанию автомобиля с интерактивной 3D-моделью. Интервалы ТО, объёмы жидкостей и артикулы запчастей носят ориентировочный характер и могут не совпадать с официальным руководством производителя; перед ремонтом сверяйтесь с руководством и каталогом по VIN. Приложение не является официальным сервисом производителей автомобилей. Реклама предоставляется VK Ads и показывается только добровольно — по кнопке в магазине.</p>
+    </div>
+  </footer>
+</body>
+</html>

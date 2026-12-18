@@ -403,8 +403,51 @@ h2 {
   font-weight: 600;
 }
 
+/* ---------- Garage 3D page ---------- */
+body.garage3d {
+  --accent: #f28c19;
+  --accent-2: #e07818;
+  --accent-soft: #2b1e10;
+  background: radial-gradient(900px 500px at 80% -10%, #33220f 0%, transparent 60%), var(--bg);
+}
+.garage3d .logo { font-size: 17px; }
+.garage3d .logo-icon { background: #fff; border-radius: 10px; }
+.garage3d .nav { gap: 16px; }
+.garage3d .badge { background: var(--accent-soft); border-color: #4a3520; color: #ffe0b0; }
+.garage3d .btn-primary:hover { background: #ffa733; border-color: #ffa733; }
+.garage3d .feature-icon { background: var(--accent-soft); border-color: #4a3520; color: var(--accent); }
+.garage3d .privacy-band { background: linear-gradient(135deg, #261c10, #141821); }
+.garage3d .shot img { background: #0b0b0d; }
+.phone-photo { padding: 12px; }
+.phone-shot {
+  border-radius: 28px;
+  overflow: hidden;
+  border: 1px solid #1f252f;
+  background: #000;
+  aspect-ratio: 1080 / 2436;
+}
+.phone-shot img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top center; }
+.shots {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+.shot {
+  margin: 0;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.shot img { display: block; width: 100%; height: auto; }
+.shot figcaption { padding: 12px 14px 14px; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.shot figcaption b { display: block; color: var(--fg); font-size: 14.5px; margin-bottom: 3px; }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
+  .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .phone-photo .phone-shot { aspect-ratio: 1080 / 2436; }
+  .garage3d .logo { font-size: 16px; }
   .hero-grid { grid-template-columns: 1fr; gap: 32px; }
   .hero { padding: 44px 0 30px; }
   .hero-visual { order: -1; }
@@ -418,6 +461,7 @@ h2 {
   .nav { display: none; }
   .site-header .container { min-height: 58px; }
   .features { grid-template-columns: 1fr; }
+  .shots { grid-template-columns: 1fr; }
   .facts { grid-template-columns: 1fr 1fr; }
   .privacy-band { padding: 20px; }
   .policy-wrap { padding: 16px 0 40px; }

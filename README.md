@@ -13,10 +13,19 @@
 
 ## Файлы
 
+- `privacy-3d.html` — политика конфиденциальности «АвоФиндер Гараж 3D»;
+- `garage-3d.html` — страница приложения «АвоФиндер Гараж 3D» (3D-гараж, возможности, скриншоты, приватность);
+- `icon-3d.png`, `shots/` — иконка и скриншоты для страницы `garage-3d.html`;
 - `index.html` — главная: описание приложения, возможности, приватность, поддержка;
 - `privacy.html` — политика конфиденциальности (для карточки RuStore);
 - `style.css` — общие стили (тёмная тема, адаптив под телефон/ПК, печать);
 - `icon.png` — иконка 512×512 для сайта и `og:image`.
+
+## Адреса страниц
+
+- Сайт «АвоФиндер»: https://avofinder.github.io/avofinder-site/ (`index.html`)
+- «АвоФиндер Гараж 3D»: https://avofinder.github.io/avofinder-site/garage-3d.html
+- Политика «АвоФиндер Гараж 3D»: https://avofinder.github.io/avofinder-site/privacy-3d.html
 
 ## Как обновить сайт
 

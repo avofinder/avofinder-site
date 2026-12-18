@@ -434,13 +434,19 @@ body.garage3d {
 }
 .shot {
   margin: 0;
+  padding: 14px 14px 0;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 18px;
+  border-radius: 20px;
+}
+.shot-screen {
+  border-radius: 16px;
   overflow: hidden;
+  border: 1px solid #2a303b;
+  background: #07090d;
 }
 .shot img { display: block; width: 100%; height: auto; }
-.shot figcaption { padding: 12px 14px 14px; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.shot figcaption { padding: 12px 2px 14px; color: var(--muted); font-size: 13px; line-height: 1.45; }
 .shot figcaption b { display: block; color: var(--fg); font-size: 14.5px; margin-bottom: 3px; }
 
 /* ---------- Responsive ---------- */
@@ -470,6 +476,18 @@ body.garage3d {
   .policy-card section { padding: 16px 0; }
   .policy-card h2 { font-size: 18px; }
   .hero-visual { display: none; }
+}
+
+@media (max-width: 980px) and (min-width: 601px) {
+  .garage3d .site-header .container { flex-wrap: wrap; row-gap: 4px; padding: 8px 0; }
+  .garage3d .logo { white-space: nowrap; font-size: 15px; }
+  .garage3d .nav { flex-wrap: wrap; row-gap: 2px; justify-content: flex-end; gap: 6px 12px; font-size: 13px; }
+}
+@media (max-width: 760px) and (min-width: 601px) {
+  .garage3d .nav a:nth-child(3), .garage3d .nav a:nth-child(5) { display: none; }
+}
+@media (max-width: 680px) and (min-width: 601px) {
+  .garage3d .nav a:nth-child(2) { display: none; }
 }
 
 @media print {
